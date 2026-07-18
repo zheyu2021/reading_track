@@ -1,0 +1,6 @@
+{
+  "name": "News Oral Comprehension Tutor",
+  "description": "An AI-powered reading comprehension and oral testing tutor. Enter news URLs in English or Chinese to generate open-ended oral questions, grade user responses, track cumulative scores across topics, and get customized reading suggestions.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
